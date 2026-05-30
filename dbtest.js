@@ -4,11 +4,10 @@ const { Client } = require("pg");
 const app = express();
 
 const client = new Client({
-  user: "postgres",
-  password: "Vishu@123",
-  database: "phu183",
-  host: "localhost",
-  port: 5432,
+  connectionString: "postgresql://neondb_owner:npg_4mPnru3ejclY@ep-divine-feather-aqg2zw9y-pooler.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
+  ssl: {
+    rejectUnauthorized: false,
+  },
 });
 
 client.connect()
